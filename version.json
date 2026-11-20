@@ -1,11 +1,11 @@
 {
-  "version": "3.2",
-  "version_code": 32,
+  "version": "3.3",
+  "version_code": 33,
   "download_url": "https://b24.engpx.ru/~kMmVo",
-  "release_date": "2026-11-11",
+  "release_date": "2026-11-20",
   "is_mandatory": false,
   "whats_new": [
-    "Улучшена стабильность работы",
+    "Доработан интерфейс главного окна",
     "Исправлены обнаруженные ошибки"
   ],
   "min_supported_version": "2.5"
