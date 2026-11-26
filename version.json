@@ -1,12 +1,12 @@
 {
-  "version": "3.3",
-  "version_code": 33,
+  "version": "3.4",
+  "version_code": 34,
   "download_url": "https://b24.engpx.ru/~kMmVo",
-  "release_date": "2026-11-20",
+  "release_date": "2026-11-26",
   "is_mandatory": false,
   "whats_new": [
-    "Доработан интерфейс главного окна",
-    "Исправлены обнаруженные ошибки"
-  ],
+    "Изменены цены на радиаторы и кронштейны, которые вступят в действие с 01.12.26",
+    "Актуализированы мощности радиаторов VK/K Classic - 10, 20 и 30 типов"
+    ],
   "min_supported_version": "2.5"
 }
